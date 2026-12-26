@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aestheticaskin.github.io/sitemap.xml
